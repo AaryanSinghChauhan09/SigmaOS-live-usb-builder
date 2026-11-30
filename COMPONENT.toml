@@ -1,0 +1,7 @@
+[component]
+name = "SigmaOS-live-usb-builder"
+tier = 2
+stability = "beta"
+language = "rust"
+description = "Live USB image creation and device flashing tool for SigmaOS"
+upstream = []

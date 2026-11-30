@@ -1,0 +1,16 @@
+[package]
+name = "sigmaos_live_usb_builder"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Live USB image creation and device flashing tool for SigmaOS"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"
+dirs = "7.0.0"
+
+[[bin]]
+name = "sigmaos-live-usb-builder"
+path = "src/main.rs"
