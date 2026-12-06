@@ -6,6 +6,8 @@ use std::fs;
 use std::path::PathBuf;
 use thiserror::Error;
 
+pub mod imaging;
+
 #[derive(Debug, Error)]
 pub enum UsbBuilderError {
     #[error("image not found: {0}")]
@@ -239,7 +241,11 @@ mod tests {
     use super::*;
 
     fn tmp_file(name: &str, size: usize) -> PathBuf {
-        let dir = std::env::temp_dir().join(format!("sigmaos-usb-test-{}", std::process::id()));
+        use std::sync::atomic::{AtomicU64, Ordering};
+        static COUNTER: AtomicU64 = AtomicU64::new(0);
+        let n = COUNTER.fetch_add(1, Ordering::Relaxed);
+        let dir =
+            std::env::temp_dir().join(format!("sigmaos-usb-test-{}-{}", std::process::id(), n));
         fs::create_dir_all(&dir).unwrap();
         let p = dir.join(name);
         fs::write(&p, vec![0u8; size]).unwrap();
