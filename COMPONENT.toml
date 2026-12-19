@@ -3,5 +3,6 @@ name = "SigmaOS-live-usb-builder"
 tier = 2
 stability = "beta"
 language = "rust"
+license = "GPL-3.0-or-later"
 description = "Live USB image creation and device flashing tool for SigmaOS"
 upstream = []

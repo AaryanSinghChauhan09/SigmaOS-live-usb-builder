@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
 #![forbid(unsafe_code)]
 //! sigmaos-live-usb-builder — flash live USB images for SigmaOS.
 use sigmaos_live_usb_builder::imaging;
@@ -126,7 +127,10 @@ fn main() {
                     );
                 }
             }
-            Err(e) => eprintln!("error: {e}"),
+            Err(e) => {
+                eprintln!("error: {e}");
+                exit(1);
+            }
         },
         _ => usage(),
     }
