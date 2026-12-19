@@ -1,6 +1,6 @@
 ---
 name: sigmaos-live-usb-builder-maintenance
-description: Maintain SigmaOS-live-usb-builder (system): Live USB image creation and device flashing tool for SigmaOS
+description: "Maintain SigmaOS-live-usb-builder (system): Live USB image creation and device flashing tool for SigmaOS"
 ---
 
 # SigmaOS-live-usb-builder Maintenance & Parity Skill
