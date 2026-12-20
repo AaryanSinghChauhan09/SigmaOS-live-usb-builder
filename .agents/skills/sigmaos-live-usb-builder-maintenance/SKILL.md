@@ -45,13 +45,10 @@ Use this skill whenever modifying `SigmaOS-live-usb-builder` code, tests, manife
 ### 3.2 Component-Specific Rules
 
 ### Component-Specific Rules
-- Consume `SigmaOS-ISO` Debian-edition ISO artifacts only after checksum +
-  signature verification.
-- Produce media bootable on BIOS and UEFI; verify in QEMU before release.
-- `--dry-run` default; explicit `--confirm-device` for writes; never touch
-  mounted or system disks.
-- Keep writer implementations streaming (no full-image buffering) and
-  fsync-verified on completion.
+- Keep `COMPONENT.toml` truthful (`description`, `provides`, `depends_on`) and run `make verify` in `sigmaos-work/SigmaOS/` when `[contract]` fields change.
+- Load the domain skill matching this component's area (see §7) and treat the gates in `STATUS.md` §4.1/§4.1a as the definition of done.
+- On the Debian edition, prefer apt/dpkg semantics, `--dry-run`-first destructive ops, UEFI+BIOS coverage, and preseed parity; on the Arch track, pacman/libalpm equivalents.
+
 
 ### 3.3 Build & Test Commands
 
