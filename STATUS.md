@@ -57,6 +57,18 @@ Architectural and reliability patterns inspired by mature open-source components
 
 - [ ] Maintain `cargo test` / CI green status and keep `COMPONENT.toml` & `wiki/` synced with fleet changes.
 
+### 4.1a Debian-Edition Readiness (Debian/Mint-inspired gates)
+
+USB installer creation for the Debian edition:
+
+- [ ] Consume `SigmaOS-ISO` Debian-edition ISO artifacts; verify SHA-256 +
+      GPG signature before writing.
+- [ ] Produce bootable media for BIOS and UEFI (hybrid ISO) and verify in
+      QEMU before publishing.
+- [ ] `--dry-run` default + explicit device confirmation for all writes;
+      refuse to overwrite mounted or system disks.
+- [ ] Document Debian/Mint-style USB-creation steps in `wiki/`.
+
 ### 4.2 Architecture & Feature Roadmap (Bootloader, Kernel & Hardware Abstraction)
 
 1. Harden atomic boot-slot/state persistence with fsync barriers, checksummed headers, and deterministic rollback counters (RAUC/systemd-boot pattern).
