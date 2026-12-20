@@ -45,8 +45,13 @@ Use this skill whenever modifying `SigmaOS-live-usb-builder` code, tests, manife
 ### 3.2 Component-Specific Rules
 
 ### Component-Specific Rules
-<Add domain-specific rules for this component's area of operation.>
-
+- Consume `SigmaOS-ISO` Debian-edition ISO artifacts only after checksum +
+  signature verification.
+- Produce media bootable on BIOS and UEFI; verify in QEMU before release.
+- `--dry-run` default; explicit `--confirm-device` for writes; never touch
+  mounted or system disks.
+- Keep writer implementations streaming (no full-image buffering) and
+  fsync-verified on completion.
 
 ### 3.3 Build & Test Commands
 
