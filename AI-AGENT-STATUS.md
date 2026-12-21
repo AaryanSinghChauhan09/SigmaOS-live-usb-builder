@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-live-usb-builder
 - **Description:** Live USB image creation and device flashing tool for SigmaOS
-- **Implementation:** Rust crate — 3 source file(s), ~722 LOC
+- **Implementation:** Rust — 4 source file(s), ~787 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs: regenerate agent skill with installer/debian domain rules (2026-12-20)
+- **Last commit:** docs(skill): fill maintenance status from STATUS.md + README touch-ups (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
