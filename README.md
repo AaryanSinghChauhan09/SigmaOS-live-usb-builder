@@ -1,24 +1,41 @@
 # SigmaOS-live-usb-builder
 
-Live USB image creation and device flashing tool for SigmaOS.
+> Live USB image creation and device flashing tool for SigmaOS
 
-## Features
+Builds bootable SigmaOS live images and writes them to USB devices —
+device discovery, image verification, and safe flashing.
 
-- Image source management (ISO/IMG/RAW) with size verification
-- Safe target device validation (rejects mounted/NVMe/system paths)
-- Flash job state machine (Idle → Writing → Syncing → Done/Failed)
-- Job persistence to `$XDG_STATE_HOME/sigmaos/live-usb-builder/`
-- CLI: `verify`, `list`
+## Details
+
+- **Kind:** binary (`sigmaos_live_usb_builder`, module `imaging`)
+- **Language:** Rust
+- **Maturity:** implemented — see `COMPONENT.toml`
+- **License:** GPL-3.0-or-later
 
 ## Build & Test
 
 ```sh
-cargo build
+cargo build --release
 cargo test
 cargo clippy -- -D warnings
 cargo fmt --check
 ```
 
+## Usage
+
+```sh
+sigmaos-live-usb-builder <devices|list>            # discover targets
+sigmaos-live-usb-builder flash <device> <image>    # write image
+sigmaos-live-usb-builder verify <image>            # checksum/verify
+sigmaos-live-usb-builder mounted                   # mounted volumes
+sigmaos-live-usb-builder cli                       # CLI passthrough
+```
+
+`src/imaging.rs` handles image layout; flashing requires explicit device
+selection — there is no default target.
+
 ## See Also
 
-- [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) —
+  bootable images this tool writes
+- [SigmaOS-installer](https://github.com/AaryanSinghChauhan09/SigmaOS-installer)
