@@ -6,7 +6,7 @@ Live USB image creation and device flashing tool for SigmaOS
 
 SigmaOS-live-usb-builder is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-live-usb-builder`
 
 **Depends on:** (none)
 

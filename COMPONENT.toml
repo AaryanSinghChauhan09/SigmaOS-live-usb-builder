@@ -7,5 +7,9 @@ license = "GPL-3.0-or-later"
 description = "Live USB image creation and device flashing tool for SigmaOS"
 upstream = []
 
+[contract]
+provides = ["sigmaos-live-usb-builder"]
+depends_on = []
+
 [maturity]
 status = "implemented"
