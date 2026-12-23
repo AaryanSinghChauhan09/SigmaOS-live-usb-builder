@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-live-usb-builder` code, tests, manife
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | None declared |
+| **Provides** | "sigmaos-live-usb-builder" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
