@@ -34,6 +34,11 @@ sigmaos-live-usb-builder cli                       # CLI passthrough
 `src/imaging.rs` handles image layout; flashing requires explicit device
 selection — there is no default target.
 
+## What's next
+
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## See Also
 
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) —
