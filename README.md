@@ -38,4 +38,4 @@ selection — there is no default target.
 
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) —
   bootable images this tool writes
-- [SigmaOS-installer](https://github.com/AaryanSinghChauhan09/SigmaOS-installer)
+- [SigmaOS-install](https://github.com/AaryanSinghChauhan09/SigmaOS-install)
