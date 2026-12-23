@@ -12,4 +12,4 @@ provides = ["sigmaos-live-usb-builder"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
