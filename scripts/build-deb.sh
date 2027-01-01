@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Live USB image creation and device flashing tool for SigmaOS
- Live USB image creation and device flashing tool for SigmaOS
+ SigmaOS component: Live USB image creation and device flashing tool for SigmaOS
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
