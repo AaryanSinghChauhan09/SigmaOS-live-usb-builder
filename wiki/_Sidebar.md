@@ -1,6 +1,7 @@
 ## SigmaOS-live-usb-builder
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-live-usb-builder — Development Plan
 - [live-usb-builder_Wiki](live-usb-builder_Wiki.md) — SigmaOS-live-usb-builder Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-live-usb-builder — Regression Matrix
 - [SIGMAOS-LIVE-USB-BUILDER_Wiki](SIGMAOS-LIVE-USB-BUILDER_Wiki.md) — SigmaOS-SigmaOS-live-usb-builder Component Wiki
